@@ -37,6 +37,8 @@ Resources for looking up official documentation, code snippets, and learning too
 ## 🛠️ Tools & Extensions
 Helpful tools and browser extensions for improving your coding workflow.
 
+- [BestJSON](https://bestjson.com/) - Format, validate, inspect, and compare saved JSON responses locally in the browser.
+
 - [Visual Studio Code](https://code.visualstudio.com/) - A powerful, free code editor for development.
 - [Postman](https://www.postman.com/) - A popular API testing tool.
 - [Git Kraken](https://www.gitkraken.com/) - A Git GUI that simplifies working with repositories.
